@@ -3,6 +3,7 @@
 ```txt
 > Computer Science student @ UFMG
 > IFCE — Integrated Technical Degree in Informatics
+> Cybersecurity Researcher @ CCSC
 > FireUAI — Web Security CTF squad
 > English speaker
 ```
